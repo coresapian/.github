@@ -166,7 +166,7 @@ Describe the use case, not just the solution. Explain *why* the feature matters 
 
 ### Security Vulnerabilities
 
-**Do not file public issues for security bugs.** Email security@coresapian.com instead.
+**Do not file public issues for security bugs.** Email info@coresapian.com instead.
 
 ---
 
