@@ -29,6 +29,8 @@ jobs:
     name: Python Dependency Audit
     if: inputs.language == 'python' || inputs.language == 'both'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults:
       run:
         working-directory: ${{ inputs.working-directory }}
@@ -59,16 +61,18 @@ jobs:
 
       - name: Run pip-audit
         run: |
-          ARGS=""
-          if [ "${{ inputs.fail-on-vulnerability }}" != "true" ]; then
-            ARGS="--no-deps"
+          if [ "${{ inputs.fail-on-vulnerability }}" = "true" ]; then
+            pip-audit
+          else
+            pip-audit || true
           fi
-          pip-audit $ARGS || [ "${{ inputs.fail-on-vulnerability }}" != "true" ]
 
   npm-audit:
     name: Node Dependency Audit
     if: inputs.language == 'node' || inputs.language == 'both'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults:
       run:
         working-directory: ${{ inputs.working-directory }}
@@ -80,7 +84,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
           cache: npm
           cache-dependency-path: |
             ${{ inputs.working-directory }}/package-lock.json
@@ -99,6 +103,8 @@ jobs:
   gitleaks:
     name: Secret Detection (Gitleaks)
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
@@ -114,6 +120,9 @@ jobs:
   dependency-review:
     name: Dependency Review
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
     if: github.event_name == 'pull_request' || github.event_name == 'pull_request_target'
 
     steps:

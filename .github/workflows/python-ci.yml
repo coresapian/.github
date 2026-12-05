@@ -17,6 +17,8 @@ on:
 jobs:
   python-ci:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults:
       run:
         working-directory: ${{ inputs.working-directory }}

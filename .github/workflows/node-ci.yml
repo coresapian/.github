@@ -6,7 +6,7 @@ on:
       node-version:
         description: "Node.js version to use"
         required: false
-        default: "20"
+        default: "24"
         type: string
       package-manager:
         description: "Package manager to use (npm, yarn, pnpm, bun)"
@@ -42,11 +42,25 @@ on:
 jobs:
   node-ci:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults:
       run:
         working-directory: ${{ inputs.working-directory }}
 
     steps:
+      - name: Validate package-manager input
+        env:
+          PACKAGE_MANAGER: ${{ inputs.package-manager }}
+        run: |
+          case "$PACKAGE_MANAGER" in
+            npm|yarn|pnpm|bun) ;;
+            *)
+              echo "::error::Unsupported package-manager: $PACKAGE_MANAGER (expected npm, yarn, pnpm, or bun)"
+              exit 1
+              ;;
+          esac
+
       - name: Checkout repository
         uses: actions/checkout@v4
 

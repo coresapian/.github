@@ -1,0 +1,31 @@
+name: Self-check
+
+# The reusable workflows in this repo are workflow_call-only and never run
+# on their own. This workflow exercises them on this repo itself, on every
+# push / PR to main and weekly, so a broken workflow, a stale runtime, or a
+# committed secret is caught here instead of in a consumer repo.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  security-scan:
+    # language: python only — this repo has no package.json, so the npm-audit
+    # job's `npm ci` step would fail. fail-on-vulnerability: false — this
+    # repo has no project dependencies, so pip-audit findings here would be
+    # runner-environment noise. Gitleaks still fails the run on a secret.
+    uses: ./.github/workflows/security-scan.yml
+    with:
+      language: python
+      fail-on-vulnerability: false
+    permissions:
+      contents: read
+      pull-requests: write
