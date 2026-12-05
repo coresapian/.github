@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+._*
+
+# Secrets / credentials — never commit these
+.env
+.env.*
+*.pem
+*.key
