@@ -1,32 +1,40 @@
 # CODEOWNERS - coresapian
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# NOTE: owners must be a GitHub username (@user) or a team (@org/team).
+# A bare org name (e.g. `@coresapian`) is not a valid code owner and GitHub
+# silently requests nobody. This file previously used `@coresapian` on every
+# line (audit finding F3); it now names the repo maintainer directly.
+# If a team (e.g. @coresapian/core-team) is created, replace the owner below.
+# NOTE: CODEOWNERS does not propagate org-wide from the .github repo — each
+# repo needs its own CODEOWNERS file.
 
 # Default owner for everything
-* @coresapian
+* @Data-based-eng
 
 # Python
-*.py @coresapian
+*.py @Data-based-eng
 
 # Swift
-*.swift @coresapian
+*.swift @Data-based-eng
 
 # Godot (GDScript)
-*.gd @coresapian
+*.gd @Data-based-eng
 
 # TypeScript
-*.ts @coresapian
-*.tsx @coresapian
+*.ts @Data-based-eng
+*.tsx @Data-based-eng
 
 # JavaScript
-*.js @coresapian
-*.jsx @coresapian
+*.js @Data-based-eng
+*.jsx @Data-based-eng
 
 # YAML
-*.yaml @coresapian
-*.yml @coresapian
+*.yaml @Data-based-eng
+*.yml @Data-based-eng
 
 # Docker
-Dockerfile* @coresapian
+Dockerfile* @Data-based-eng
 
 # GitHub config
-.github/* @coresapian
+.github/* @Data-based-eng
