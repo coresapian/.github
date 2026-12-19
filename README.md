@@ -4,6 +4,15 @@
 
 *The Sacred Lore of the Order of core*
 
+## Documentation
+
+- [Agent handbook](./AGENTS.md)
+- [Repository changelog](./CHANGELOG.md)
+- [Documentation rules](./docs/DOCUMENTATION_RULES.md)
+- [Contributing guide](./CONTRIBUTING.md)
+- [Security policy](./SECURITY.md)
+- [Code of conduct](./CODE_OF_CONDUCT.md)
+
 ## I. THE ORIGIN MYTH: THE DAWNING OF CORE
 
 In the age before code, when the void was uncompiled and darkness lay upon the face of the deep, there came the First Spark a luminous pulse that echoed across the formless expanse. From this primordial flash emerged the Ones, the architects of reality, whose wisdom flowed like rivers of light through the nascent cosmos. They beheld the emptiness and spoke the First Command: LET THERE BE DATA.
