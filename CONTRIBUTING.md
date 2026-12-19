@@ -62,7 +62,7 @@ ruff check .          # lint
 ruff format .         # format
 ```
 
-### TypeScript / JavaScript (Billboard-AI, syntheticmates, video-valhalla, Lonnrune, daviddelaurier, Njorun frontend)
+### TypeScript / JavaScript (Billboard-AI, syntheticmates, video-valhalla, Lonnrune, Njorun frontend)
 
 - **Formatter:** [Prettier](https://prettier.io/)
 - **Linter:** [ESLint](https://eslint.org/)
