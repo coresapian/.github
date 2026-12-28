@@ -8,6 +8,8 @@ assignees: ""
 
 ## Problem Statement
 
+> Warning: redact credentials, tokens, keys, and personal data from descriptions, logs, and screenshots before submitting. Never paste secrets into an issue.
+
 A clear and concise description of the problem or limitation you are facing.
 
 ## Proposed Solution

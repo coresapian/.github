@@ -9,11 +9,12 @@ A clear and concise description of the changes in this pull request.
 - [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
 - [ ] Documentation update
 - [ ] Refactor (no functional changes)
-- [ ] CI / Build changes
+- [ ] Tooling / Build changes
 
 ## Checklist
 
 - [ ] I have read the contributing guidelines
+- [ ] This pull request contains no credentials, tokens, keys, or personal data, including in logs and screenshots
 - [ ] My code follows the style guidelines of this project
 - [ ] I have performed a self-review of my code
 - [ ] I have commented my code, particularly in hard-to-understand areas

@@ -2,11 +2,13 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in any Coresapian project, please report it responsibly by emailing:
+Report privately, never in a public issue or pull request.
 
-**info@coresapian.com**
+Preferred, for a vulnerability in a specific repository: use GitHub private vulnerability reporting for that repository, at `https://github.com/coresapian/<repository>/security/advisories/new` (replace `<repository>` with the affected repository name). That opens a private security advisory visible only to you and the maintainers.
 
-Please do not file public issues or pull requests for security-related problems.
+Fallback, when private vulnerability reporting is not enabled on the affected repository or the issue spans several projects: email **info@coresapian.com**.
+
+Please do not file public issues or pull requests for security-related problems, and do not include credentials, tokens, or other secrets in a report beyond what is needed to describe the issue.
 
 ## What Qualifies as a Security Issue
 
