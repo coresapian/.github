@@ -1,9 +1,36 @@
 # macOS
 .DS_Store
 ._*
+.AppleDouble
+.LSOverride
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
 
 # Secrets / credentials — never commit these
 .env
 .env.*
+!.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+credentials.json
+credentials*.json
+*secret*.json
+*secret*.txt
+
+# Local tooling artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log

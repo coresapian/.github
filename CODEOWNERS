@@ -36,5 +36,17 @@
 # Docker
 Dockerfile* @Data-based-eng
 
-# GitHub config
-.github/* @Data-based-eng
+# Community health and security files
+/SECURITY.md @Data-based-eng
+/CODE_OF_CONDUCT.md @Data-based-eng
+/CODEOWNERS @Data-based-eng
+/.gitignore @Data-based-eng
+
+# Issue and pull request templates
+/ISSUE_TEMPLATE/ @Data-based-eng
+/PULL_REQUEST_TEMPLATE.md @Data-based-eng
+
+# Organization profile and documentation
+/profile/ @Data-based-eng
+/docs/ @Data-based-eng
+/*.md @Data-based-eng

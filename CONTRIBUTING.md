@@ -56,8 +56,9 @@ Consistency matters. Run formatters and linters **before** committing.
 - **Line length:** 120
 - **Python version:** target the minimum version specified in each repo's `pyproject.toml`
 
+Use the version of ruff pinned by the target repository (in its `pyproject.toml`, lock file, or requirements file). Do not install an unpinned latest version from the network.
+
 ```bash
-pip install ruff
 ruff check .          # lint
 ruff format .         # format
 ```
@@ -68,9 +69,12 @@ ruff format .         # format
 - **Linter:** [ESLint](https://eslint.org/)
 - **Config:** each repo ships its own — use what's there, don't introduce new rules unilaterally.
 
+Use the versions pinned by the target repository's lock file: install with `npm ci` first, then run the locally installed tools so nothing unpinned is fetched from the network.
+
 ```bash
-npx prettier --write .
-npx eslint .
+npm ci
+npx --no-install prettier --write .
+npx --no-install eslint .
 ```
 
 ### Swift (Njorun macOS app, VisionVend iOS)
@@ -111,7 +115,7 @@ We use **[Conventional Commits](https://www.conventionalcommits.org/)**:
 | `style` | Formatting, whitespace (no logic change) |
 | `refactor` | Code restructuring without behavior change |
 | `test` | Adding or updating tests |
-| `chore` | Build, CI, tooling, dependencies |
+| `chore` | Build, tooling, dependencies |
 | `perf` | Performance improvement |
 
 ### Examples
@@ -166,7 +170,7 @@ Describe the use case, not just the solution. Explain *why* the feature matters 
 
 ### Security Vulnerabilities
 
-**Do not file public issues for security bugs.** Email info@coresapian.com instead.
+**Do not file public issues for security bugs.** Report privately through GitHub private vulnerability reporting for the affected repository (`https://github.com/coresapian/<repository>/security/advisories/new`), or by email to info@coresapian.com if that path is not enabled. See [SECURITY.md](./SECURITY.md).
 
 ---
 
