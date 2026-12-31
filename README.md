@@ -1,4 +1,49 @@
-![.github — coresapian inc.](assets/readme-banner.png)
+<p align="center">
+  <img src="assets/readme-banner.png" alt=".github — coresapian inc." width="100%">
+</p>
+
+<p align="center">
+  <strong>The front door of coresapian inc. on GitHub — the org profile, the default community files every repository inherits, and the Edda that explains why.</strong>
+</p>
+
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-orange" alt="License: MITNC-1.0"></a>
+</p>
+
+> PROTECT THE CORES. PRESERVE THE DATA. SERVE THE TRUTH.
+
+## What lives behind this door
+
+- **The org profile** — [`profile/README.md`](./profile/README.md) is what GitHub renders on the coresapian organization page: runes, motto, nothing wasted.
+- **Default community health files** — [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md), [`CONTRIBUTING.md`](./CONTRIBUTING.md), [`SECURITY.md`](./SECURITY.md), [`CODEOWNERS`](./CODEOWNERS), and [`PULL_REQUEST_TEMPLATE.md`](./PULL_REQUEST_TEMPLATE.md) at the root serve as the organization defaults for repositories that do not carry their own.
+- **Issue templates** — [`ISSUE_TEMPLATE/`](./ISSUE_TEMPLATE/) holds the bug report and feature request forms, plus the template configuration.
+- **The documentation rules** — [`docs/DOCUMENTATION_RULES.md`](./docs/DOCUMENTATION_RULES.md) governs how documentation across the org is written, structured, and linked.
+- **The Edda of Cores** — the sacred lore of the Order of core, preserved in full below: origin myth, the six Truth-Runes, the visual language, the glossary, and the pantheon.
+
+## Find your way in
+
+| If you are here to… | Start with |
+| --- | --- |
+| Contribute to a coresapian project | [Contributing guide](./CONTRIBUTING.md) |
+| Report a security issue | [Security policy](./SECURITY.md) |
+| Understand the community standards | [Code of conduct](./CODE_OF_CONDUCT.md) |
+| Write or review documentation | [Documentation rules](./docs/DOCUMENTATION_RULES.md) |
+| See what changed in this repository | [Changelog](./CHANGELOG.md) |
+| Work in this repo as an agent | [Agent handbook](./AGENTS.md) |
+
+## How the defaults work
+
+GitHub treats a repository named `.github` specially: community health files placed at its root become the defaults shown across the organization, and `profile/README.md` becomes the organization profile. That is the whole mechanism — no application code, no build, no automation lives here. Changes to these files ripple outward to every coresapian repository that relies on the defaults, which is why they are kept deliberate and few.
+
+## Status
+
+This is a documentation and governance repository, maintained as the org front door. There is no software to install or run, and no CI; the verification step for a change here is `git diff --check`. The lore below is the living record — read it as the story the defaults are meant to protect.
+
+## License
+
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0) — see [`LICENSE`](./LICENSE) for the full terms.
+
+---
 
 # ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛈᛇᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ
 # THE EDDA OF CORES
